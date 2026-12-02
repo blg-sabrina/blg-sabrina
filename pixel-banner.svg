@@ -1,15 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title desc">
-<title id="title">Sabrina’s GitHub portfolio</title><desc id="desc">A lavender pixel robot gently floats over a neon skyline while stars twinkle and a comet crosses the sky.</desc>
+<title id="title">Sabrina’s GitHub portfolio</title><desc id="desc">A lavender pixel robot patrols the night sky and a mint drone races across the skyline.</desc>
 <style>
-@keyframes hover { 0%,100% {transform:translateY(0)} 50% {transform:translateY(-11px)} }
+@keyframes patrol {
+  0%,100% { transform: translate(0,0); }
+  18% { transform: translate(69px,-19px); }
+  37% { transform: translate(103px,52px); }
+  63% { transform: translate(-43px,54px); }
+  82% { transform: translate(-68px,-10px); }
+}
+@keyframes runway {
+  0% { transform: translate(0,0); }
+  45% { transform: translate(827px,-11px); }
+  55% { transform: translate(827px,-11px); }
+  100% { transform: translate(0,0); }
+}
+@keyframes eyes { 0%,44%,49%,100% { opacity:1; } 46%,47% { opacity:.19; } }
+.drone { animation: runway 11s ease-in-out infinite; }
+.eyes { animation: eyes 5s linear infinite; }
 @keyframes twinkle { 0%,100% {opacity:.28} 50% {opacity:1} }
 @keyframes fly { 0%,66% {transform:translate(0,0);opacity:0} 72% {opacity:1} 88%,100% {transform:translate(180px,90px);opacity:0} }
 @keyframes signal { 0%,100% {opacity:.36} 50% {opacity:1} }
-.bot {animation:hover 3.8s ease-in-out infinite}
+.bot {animation:patrol 8s ease-in-out infinite}
 .spark {animation:twinkle 3.2s ease-in-out infinite}
 .comet {opacity:0;animation:fly 9s linear infinite}
 .signal {animation:signal 2.2s ease-in-out infinite}
-@media (prefers-reduced-motion:reduce) {.bot,.spark,.comet,.signal {animation:none}}
+@media (prefers-reduced-motion:reduce) {.bot,.spark,.comet,.signal,.drone,.eyes {animation:none}}
 </style>
 <defs><linearGradient id="night" x2="0" y2="1"><stop stop-color="#151831"/><stop offset="1" stop-color="#281541"/></linearGradient><linearGradient id="pink"><stop stop-color="#f8adf0"/><stop offset="1" stop-color="#a6ffe0"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b285ea" stroke-opacity=".11"/></pattern></defs>
 <path d="M16 0H944V16H960V304H944V320H16V304H0V16H16Z" fill="url(#night)"/>
@@ -24,17 +39,23 @@
 <text x="58" y="205" font-size="22" fill="#f3e8ff">Executive office · Technical delivery</text>
 <text x="58" y="234" font-size="18" fill="#d3bcf2">Cloud operations / @blg-sabrina</text>
 </g>
-<ellipse class="signal" cx="751" cy="237" rx="75" ry="6" fill="#bb86ff" opacity=".45"/>
+
 <g class="bot" shape-rendering="crispEdges">
 <path d="M739 77V58h21" fill="none" stroke="#f9a4df" stroke-width="8"/>
 <rect class="signal" x="759" y="52" width="12" height="12" fill="#a5ffe0"/>
 <path d="M706 79h90v12h12v16h12v51h-12v19h-15v10h-87v-10h-15v-19h-12v-51h12V91h15z" fill="#b595f1"/>
 <path d="M706 84h90v9h12v14h-19V96h-77v11h-21V93h15z" fill="#e4cbff"/>
 <path d="M710 105h79v8h8v43h-8v9h-79v-9h-8v-43h8z" fill="#2a2047"/>
-<path d="M715 123h16v16h-16zm53 0h16v16h-16z" fill="#a5ffe0"/>
+<path class="eyes" d="M715 123h16v16h-16zm53 0h16v16h-16z" fill="#a5ffe0"/>
 <path d="M711 147h12v6h-12zm66 0h12v6h-12zm28 13h8v6h-8z" fill="#ffa9db"/>
 <path d="M739 142h5v5h12v-5h5v8h-5v4h-12v-4h-5z" fill="#e1c9ff"/>
 <path d="M718 182h65v18h-9v11h-20v-8h-10v8h-18v-11h-8z" fill="#a781e8"/>
 <path class="signal" d="M746 185h9v9h-9z" fill="#a5ffe0"/>
 </g>
+<g class="drone" shape-rendering="crispEdges">
+<path d="M56 276h16v-5h13v5h14v6H85v4H72v-4H56z" fill="#c7abff"/>
+<path d="M74 274h9v6h-9z" fill="#a6ffe0"/>
+<path class="signal" d="M51 277h4v4h-4zm49 0h4v4h-4z" fill="#f7a9e2"/>
+</g>
 </svg>
+
