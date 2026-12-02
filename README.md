@@ -20,23 +20,14 @@ I work across **executive office operations, technical project delivery, and acc
 
 **Also in my toolkit** · Compose Multiplatform, GitHub CLI, ECS, EC2, RDS, S3, IAM, CloudWatch, Jira, Confluence, Google Workspace, Akaun, BigLedger ERP, GA4, and Appier CDP.
 
-## 🏆 GitHub Trophies
+## 🏆 Trophies, skills & selected work
 
-<img src="./github-trophies.svg" width="920" alt="Custom pixel trophies for Sabrina’s public portfolio, Python repositories, and GitHub community." />
-
-Custom trophies inspired by my public GitHub activity.
+<img src="./pixel-showcase.svg" width="920" alt="Eight custom trophies for Sabrina’s public portfolio, Python repositories, GitHub community, issue migration, Akaun release work, RDS optimization, Hugging Face, and Claude Academy. Six skill cards for executive office operations, ERP delivery, UAT and staging, cloud operations, GitHub workflows, and team training." />
 
 ## 📊 GitHub activity
 
 **Public profile snapshot · 2 December 2026**  
 [1 follower](https://github.com/blg-sabrina?tab=followers) · [3 following](https://github.com/blg-sabrina?tab=following) · [Contribution graph](https://github.com/blg-sabrina#js-contribution-activity)
-
-## 💜 Skills & selected work
-
-- **Executive Office & Operations** · Provide senior executive support, coordinate calendars and leadership meetings, and track decisions and follow-ups across teams.
-- **Product and customer delivery** · Coordinate Akaun staging checks and release readiness, translate ERP requirements into UAT scenarios, track ETL dependencies, and prepare proposals and handovers.
-- **Cloud and engineering operations** · Review AWS spend and retention, verify RDS reservation coverage, support ECS releases and IAM reviews, and coordinate GitHub issue migration and worklog reporting.
-- **Team enablement** · Create onboarding materials and ERP training for stock replenishment and order fulfillment.
 
 ## ✨ AI credentials
 
