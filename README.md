@@ -8,34 +8,32 @@
 
 ## ✦ Hi, I’m Sabrina
 
-I work across the **executive office, technical project delivery, and account management at BigLedger**. I keep leadership priorities moving, coordinate releases with engineering teams, and help customers get from requirements to rollout.
+I work across **executive office operations, technical project delivery, and account management at BigLedger**. I coordinate leadership priorities, help engineering teams get releases ready, and guide customers from requirements through UAT and rollout.
 
-### 💜 Executive office & operations
+## 🏆 Achievements & GitHub stats
 
-I provide senior executive support and coordinate leadership priorities across teams. I organize calendars and meetings, track decisions and action items, and follow up with owners so deadlines and commitments stay visible.
+<img src="./pixel-achievements.svg" width="920" alt="Pixel trophies for Jira-to-GitHub issue migration, Akaun Applet Store release readiness, and AWS RDS optimization. GitHub profile snapshot, 2 December 2026: 3,243 contributions in the last year and 19 repositories shown on the profile." />
 
-### 🛸 Product & customer delivery
+The pixel trophies highlight projects I’ve worked on. GitHub updates the contribution graph separately from this dated snapshot.
 
-- **Akaun Applet Store** · Coordinated release preparation for Trending Applets, including staging checks and UAT planning.
-- **ERP rollouts** · Translate customer requirements into UAT scenarios, track ETL dependencies, and prepare proposals and handovers.
-- **Team enablement** · Create onboarding materials and training for stock replenishment, order fulfillment, and ERP workflows.
+[Contribution activity](https://github.com/blg-sabrina#js-contribution-activity) · [GitHub achievement badges](https://github.com/blg-sabrina?tab=achievements)
 
-### ☁️ Cloud & engineering operations
+## 💜 Skills & selected work
 
-- **AWS** · Verify RDS reservation coverage, review cloud spend and retention, and support ECS release checks and access reviews.
-- **GitHub** · Coordinate issue workflows, Jira-to-GitHub migration, and worklog reporting across engineering teams.
+- **Executive Office & Operations** · Provide senior executive support, coordinate calendars and leadership meetings, and track decisions and follow-ups across teams.
+- **Product and customer delivery** · Coordinate Akaun staging checks and release readiness, translate ERP requirements into UAT scenarios, track ETL dependencies, and prepare proposals and handovers.
+- **Cloud and engineering operations** · Review AWS spend and retention, verify RDS reservation coverage, support ECS releases and IAM reviews, and coordinate GitHub issue migration and worklog reporting.
+- **Team enablement** · Create onboarding materials and ERP training for stock replenishment and order fulfillment.
 
-### ✨ AI credentials
+## ⌘ Languages & tools
+
+🐍 **Languages** · `Python` `Kotlin`  
+🧩 **Frameworks & IDEs** · `Ktor` `Compose Multiplatform` `JetBrains IDEs`  
+☁️ **Cloud & monitoring** · `AWS ECS` `EC2` `RDS` `S3` `IAM` `CloudWatch`  
+🛠️ **Delivery & collaboration** · `GitHub` `GitHub CLI` `Jira` `Confluence` `Google Workspace`  
+🪄 **ERP & analytics** · `Akaun` `BigLedger ERP` `GA4` `Appier CDP`
+
+## ✨ AI credentials
 
 🤗 **Hugging Face** · Course certification  
 ✴️ **Anthropic** · Claude Academy course certifications
-
-### ⌘ Toolkit
-
-`AWS` · `GitHub` · `Jira` · `Akaun` · `BigLedger ERP` · `Python`
-
-<div align="center">
-
-✧ 🟪 🟩 🟪 ✧
-
-</div>
