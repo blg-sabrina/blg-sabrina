@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title desc">
-<title id="title">Sabrina’s GitHub portfolio</title><desc id="desc">A lavender pixel robot patrols the night sky and a mint drone races across the skyline.</desc>
+<title id="title">Sabrina</title><desc id="desc">A lavender pixel robot patrols the night sky and a mint drone races across the skyline.</desc>
 <style>
 @keyframes patrol {
   0%,100% { transform: translate(0,0); }
@@ -33,12 +33,13 @@
 <path class="comet" d="M547 32h12v6h10v6h10v6h-12v-6h-10v-6h-10z" fill="#abffe9"/>
 <path d="M19 47V19H47m866 0h28v28M19 273v28h28m866 0h28v-28" stroke="url(#pink)" stroke-width="5" fill="none"/>
 <g font-family="monospace">
-<text x="58" y="97" font-size="20" letter-spacing="3" fill="#a4ffe1">GITHUB PORTFOLIO</text>
+
 <text x="52" y="168" font-size="82" font-weight="bold" fill="#5a3b8d">SABRINA</text>
 <text x="52" y="162" font-size="82" font-weight="bold" fill="url(#pink)">SABRINA</text>
-<text x="58" y="205" font-size="22" fill="#f3e8ff">Executive office · Technical delivery</text>
+<text x="58" y="205" font-size="22" fill="#f3e8ff">Project &amp; Account Management</text>
 <text x="58" y="234" font-size="18" fill="#d3bcf2">Cloud operations / @blg-sabrina</text>
 </g>
+
 
 <g class="bot" shape-rendering="crispEdges">
 <path d="M739 77V58h21" fill="none" stroke="#f9a4df" stroke-width="8"/>
@@ -58,4 +59,6 @@
 <path class="signal" d="M51 277h4v4h-4zm49 0h4v4h-4z" fill="#f7a9e2"/>
 </g>
 </svg>
+
+
 
