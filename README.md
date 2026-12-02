@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="./pixel-banner.svg" width="920" alt="Sabrina’s pixel portfolio. A lavender robot floats over a neon skyline with twinkling mint stars." />
+<img src="./pixel-banner.svg" width="920" alt="Sabrina’s pixel portfolio. A lavender robot patrols a neon skyline while a mint drone glides past." />
 
 [BigLedger](https://github.com/bigledger) · [Akaun](https://github.com/akaun) · [My repositories](https://github.com/blg-sabrina?tab=repositories)
+
+[🧰 Tools](#-languages--tools) · [🏆 Trophies](#-trophies-skills--selected-work) · [📊 Stats](#-github-stats--ai-credentials) · [🎖️ GitHub badges](https://github.com/blg-sabrina?tab=achievements)
 
 </div>
 
@@ -18,7 +20,12 @@ I work across **executive office operations, technical project delivery, and acc
 **Cloud & engineering** · AWS, Git, GitHub, GitHub Actions  
 <img src="https://skillicons.dev/icons?i=aws,git,github,githubactions&amp;theme=dark" alt="AWS, Git, GitHub, and GitHub Actions logos" />
 
-**Also in my toolkit** · Compose Multiplatform, GitHub CLI, ECS, EC2, RDS, S3, IAM, CloudWatch, Jira, Confluence, Google Workspace, Akaun, BigLedger ERP, GA4, and Appier CDP.
+<details>
+<summary>🧩 More tools</summary>
+
+Compose Multiplatform, GitHub CLI, ECS, EC2, RDS, S3, IAM, CloudWatch, Jira, Confluence, Google Workspace, Akaun, BigLedger ERP, GA4, and Appier CDP.
+
+</details>
 
 ## 🏆 Trophies, skills & selected work
 
