@@ -22,13 +22,14 @@ I work across **executive office operations, technical project delivery, and acc
 
 ## 🏆 GitHub Trophies
 
-<a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=blg-sabrina&amp;theme=tokyonight&amp;column=4&amp;row=2&amp;margin-w=8&amp;margin-h=8" alt="GitHub Profile Trophy activity cards for blg-sabrina" /></a>
+<img src="./github-trophies.svg" width="920" alt="Custom pixel trophies for Sabrina’s public portfolio, Python repositories, and GitHub community." />
 
-## 👾 Project milestones & GitHub stats
+Custom trophies inspired by my public GitHub activity.
 
-<img src="./pixel-achievements.svg" width="920" alt="Pixel trophies for Jira-to-GitHub issue migration, Akaun Applet Store release readiness, and AWS RDS optimization. GitHub profile snapshot, 2 December 2026: 3,243 contributions in the last year and 19 repositories shown on the profile." />
+## 📊 GitHub activity
 
-[View GitHub contribution activity](https://github.com/blg-sabrina#js-contribution-activity)
+**Public profile snapshot · 2 December 2026**  
+[1 follower](https://github.com/blg-sabrina?tab=followers) · [3 following](https://github.com/blg-sabrina?tab=following) · [Contribution graph](https://github.com/blg-sabrina#js-contribution-activity)
 
 ## 💜 Skills & selected work
 
