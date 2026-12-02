@@ -1,41 +1,41 @@
 <div align="center">
 
-<img src="./pixel-banner.svg" width="920" alt="Sabrina, BigLedger technical delivery and cloud operations, with a lavender pixel robot and mint stars" />
+<img src="./pixel-banner.svg" width="920" alt="Sabrina’s pixel portfolio. A lavender robot floats over a neon skyline with twinkling mint stars." />
 
-<p><code>PROJECT DELIVERY</code> ✦ <code>CLOUD OPERATIONS</code> ✦ <code>AI LEARNING</code></p>
-
-[BigLedger](https://github.com/bigledger) · [Akaun](https://github.com/akaun) · [Public projects](https://github.com/blg-sabrina?tab=repositories)
+[BigLedger](https://github.com/bigledger) · [Akaun](https://github.com/akaun) · [My repositories](https://github.com/blg-sabrina?tab=repositories)
 
 </div>
 
 ## ✦ Hi, I’m Sabrina
 
-I’m a technical project and account manager at **BigLedger**. I coordinate ERP rollouts, work with engineering teams to get releases ready for users, and support the AWS infrastructure behind the products.
+I work across the **executive office, technical project delivery, and account management at BigLedger**. I keep leadership priorities moving, coordinate releases with engineering teams, and help customers get from requirements to rollout.
 
-## ▣ Selected work
+### 💜 Executive office & operations
 
-| Focus | What I do |
-| :--- | :--- |
-| 🪄 **Akaun product delivery** | Coordinate staging readiness, release checks, and UAT for product updates, including the Trending Applet Store. |
-| ☁️ **AWS operations** | Verify RDS reservation coverage, review cloud costs and retention, and support ECS releases and IAM access reviews. |
-| 🧩 **ERP and customer delivery** | Translate customer requirements into UAT scenarios, track ETL and rollout dependencies, and prepare proposals and handover documentation. |
-| 🛠️ **Engineering operations** | Coordinate GitHub issue workflows, Jira-to-GitHub migration, worklog reporting, and follow-up across teams. |
-| 📚 **Enablement** | Develop employee onboarding material and ERP training for order fulfillment and stock replenishment workflows. |
+I provide senior executive support and coordinate leadership priorities across teams. I organize calendars and meetings, track decisions and action items, and follow up with owners so deadlines and commitments stay visible.
 
-## ✧ Certifications & education
+### 🛸 Product & customer delivery
 
-| Issuer | Credential |
-| :--- | :--- |
-| 🤗 **Hugging Face** | Course certification |
-| ✴ **Anthropic** | Claude Academy course certifications |
-| 🎓 **UMCCed** | Executive Diploma in Information Technology |
+- **Akaun Applet Store** · Coordinated release preparation for Trending Applets, including staging checks and UAT planning.
+- **ERP rollouts** · Translate customer requirements into UAT scenarios, track ETL dependencies, and prepare proposals and handovers.
+- **Team enablement** · Create onboarding materials and training for stock replenishment, order fulfillment, and ERP workflows.
 
-## ⌘ Tools I work with
+### ☁️ Cloud & engineering operations
 
-`AWS ECS` · `RDS` · `S3` · `IAM` · `CloudWatch` · `GitHub` · `Jira` · `Akaun` · `BigLedger ERP` · `Python`
+- **AWS** · Verify RDS reservation coverage, review cloud spend and retention, and support ECS release checks and access reviews.
+- **GitHub** · Coordinate issue workflows, Jira-to-GitHub migration, and worklog reporting across engineering teams.
+
+### ✨ AI credentials
+
+🤗 **Hugging Face** · Course certification  
+✴️ **Anthropic** · Claude Academy course certifications
+
+### ⌘ Toolkit
+
+`AWS` · `GitHub` · `Jira` · `Akaun` · `BigLedger ERP` · `Python`
 
 <div align="center">
 
-✧ · 🟪 🟣 🟩 · ✧
+✧ 🟪 🟩 🟪 ✧
 
 </div>
